@@ -1,4 +1,4 @@
-<p align="center"><a href="https://zeeekh35k.github.io/data-brokers-optout/"><img src="docs/assets/banner.svg" alt="Data Brokers Opt-Out" width="100%"></a></p>
+<p align="center"><a href="https://zeeekh35k.github.io/data-brokers-optout/"><img src="https://github.com/zeeekh35k/data-brokers-optout/raw/main/docs/assets/banner.svg" alt="Data Brokers Opt-Out" width="100%"></a></p>
 
 <p align="center"><a href="https://zeeekh35k.github.io/data-brokers-optout/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
