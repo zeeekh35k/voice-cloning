@@ -1,37 +1,49 @@
-<p align="center"><a href="https://zeeekh35k.github.io/data-brokers-optout/"><img src="https://github.com/zeeekh35k/data-brokers-optout/raw/main/docs/assets/banner.svg" alt="Data Brokers Opt-Out" width="100%"></a></p>
+<p align="center">
+  <a href="https://zeeekh35k.github.io/voice-cloning/"><img src="docs/assets/banner.svg" alt="语音克隆" width="100%"></a>
+</p>
 
-<p align="center"><a href="https://zeeekh35k.github.io/data-brokers-optout/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://zeeekh35k.github.io/voice-cloning/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
 <div align="center">
 
-# Data Brokers Opt-Out
+# 语音克隆
 
-**Automate personal-data removal requests to data brokers**
+**Open-source AI voice studio: clone, dictate, create**
 
-[![keyword](https://img.shields.io/badge/keyword-data-brokers-optout-7c3aed?style=flat-square)](https://github.com/zeeekh35k/data-brokers-optout)
+🔥 **语音克隆** — self-tested · always-latest releases + free beta
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/zeeekh35k/voice-cloning/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-voice-cloning-7c3aed?style=flat-square)](https://github.com/zeeekh35k/voice-cloning)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 
 </div>
 
 ---
 
-## What it is
+## 它是什么
 
+Open-source AI voice studio: clone, dictate, create — 语音克隆 工具。Clone, dictate and generate；Local inference；600+ languages support。
 
-For individuals reclaiming control over exposed identity records, data-brokers-optout streamlines statutory erasure filings across commercial people-search directories and consumer profile aggregators. Scripted workflows populate and dispatch standardized privacy suppression notices under frameworks such as GDPR and CCPA. Local status tracking logs pending confirmations and schedules periodic re-checks while keeping sensitive contact details stored locally on the user's machine.
+- Clone, dictate and generate
+- Local inference
+- 600+ languages support
+- Simple CLI
 
-## Quick start
+## 快速开始
 
 ```bash
-git clone https://github.com/zeeekh35k/data-brokers-optout
-cd data-brokers-optout
-python -m data_brokers_optout --help
+git clone https://github.com/zeeekh35k/voice-cloning
+cd voice-cloning
+python -m voice_cloning list
 ```
 
-## FAQ
+## 常见问题
 
-**What is data-brokers-optout?** — Automate personal-data removal requests to data brokers
-**Is it self-hosted?** — Yes — it runs on your machine.
+**语音克隆 是什么？** — Open-source AI voice studio: clone, dictate, create
+**本地运行吗？** — 是，全部本地。
+**有免费内测吗？** — 有，在 Telegram 群。
 
-## License
+## 许可
 
 MIT
